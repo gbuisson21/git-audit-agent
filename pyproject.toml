@@ -1,0 +1,34 @@
+[project]
+name = "git-audit-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "GaspB", email = "gaspardbuisson21@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "gitpython>=3.2.1",
+    "networkx>=3.7",
+    "pydantic>=2.14.4",
+    "rich>=15.0.0",
+    "tree-sitter>=0.27.0",
+    "tree-sitter-python>=0.25.0",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+git-audit-agent = "git_audit_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+]
